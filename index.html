@@ -1,6 +1,49 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <style>
+        .my-div {
+            padding: 20px;
+            margin: 5px;
+            border: 1px solid black;
+        }
+    </style>
+    <style>
+         .my-p {
+            padding: 1px;
+            margin: 5px;
+            border: 1px solid black;
+        }
+    </style>
+    <style>
+         .my-span {
+            padding: 1px;
+            margin: 5px;
+            border: 1px solid red;
+        }
+    </style>
+    <style>
+        .my-strong {
+            padding: 1px;
+            margin: 5px;
+            border: 1px solid blue;
+        }
+    </style>
+        <style>
+         .my-dashline {
+            padding: 1px;
+            margin: 0px;
+            border: 1px dashed red;
+        }
+         </style>
+    <style>
+         .my-border {
+           display: inline;
+           padding: 1px;
+           margin: 0px;
+           border: 1px dashed red;
+         }
+    </style>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Block vs Inline Elements</title>
@@ -12,11 +55,35 @@
             <a href="about.html">About</a> |
             <a href="examples.html">Examples</a> |
         </nav>
+        </header>
         <h1>Understanding Block vs Inline Elements </h1>
         <h2>Using Semantic Tage &amp; Including a Practice Form</h2>
         <h2>What are Block Elements</h2>
         <p>Block elements take up the full width availbe and <strong>always start on a new line</strong></p>
-        <h3>Examples include <div>, <p>, <header> </h3>
-    </header>
+        <p>Examples include &lt;div&gt;, &lt;a&gt;, &lt;header&gt; </p>
+        <div class="my-div">This is a block-level div element. </div>
+        <p class="my-p">This is a block-level paragraph element.</p>
+
+        <h1>What are Inline Elements? </h1>
+        <p>Inline elements only take up as much width as necessary and do not start on a new line.</p>
+        <p> Examples Inlcude: &lt;span&gt;, &lt;a&gt;, &lt;strong&gt;</p>
+        <p>This is a paragraph with an <span class="my-span">inline span element that</span>inside</p>
+        <p>This text contains <span class="my-strong"><strong>inline strong text</strong></span>that flows in line</p>
+
+        <h1>Comparison</h1>
+        <p>Block elements stack vertically, while inline elements flow horizontally in the same line</p>
+        <br>
+            <div class="my-dashline">block element</div>
+            <div class="my-dashline">block element</div>
+            <div class="my-dashline">block element</div>
+            <div class="my-dashline">block element</div>
+            <div class="my-dashline">block element</div>
+        <br>
+        <p class="my-border">inline elenent</p>
+        <p class="my-border">inline elenent</p>
+        <p class="my-border">inline elenent</p>
+        <p class="my-border">inline elenent</p>
+        <p class="my-border">inline elenent</p>
+        <p>© 2025 Block vs Inline Elements Tutorial</p>
 </body>
 </html>

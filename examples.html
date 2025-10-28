@@ -1,6 +1,56 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+    <style>
+        .my-div {
+            padding: 20px;
+            margin: 5px;
+            border: 1px solid black;
+        }
+    </style>
+    <style>
+         .my-p {
+            padding: 1px;
+            margin: 5px;
+            border: 1px solid black;
+        }
+    </style>
+    <style>
+          .my-span {
+            padding: 1px;
+            margin: 5px;
+            border: 1px solid red;
+        }
+    </style>
+    <style>
+        .my-green {
+            padding: 1px;
+            margin: 5px;
+            border: 1px solid darkgreen;
+        }
+    </style>
+    <style>
+        .my-strong {
+            padding: 1px;
+            margin: 5px;
+            border: 1px solid blue;
+        }
+    </style>
+    <style>
+        .my-block {
+            padding: 1px;
+            margin: 0px;
+            border: 1px solid purple;
+        }
+    </style>
+    <style>
+        .my-inline2 {
+           display: inline;
+           padding: 1px;
+           margin: 0px;
+           border: 1px dashed orange;
+        }
+    </style>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Block vs Inline Elements</title>
@@ -14,5 +64,43 @@
         </nav>
         <h1>Examples Demostration </h1>
     </header>
+    <h2> Block Elements in Action</h2>
+    <div class="my-div">This is a block div with full width.</div>
+    <p class="my-p">This is a paragraph that starts on a new line.</p>
+    <h1>Inline Elements in Action</h1>
+    <p>Here is some text with<span class="my-span">an inline span</span>and<span class="my-green"><a href=examples.html>inline link</a></span>following together.</p>
+    <p>Inline elements<span class="my-strong"><strong>do not break the line</strong></span>and only take as much space as needed.</p>
+    <h1>Side-by-Side Comparison</h1>
+    <div class="my-block">Block 1</div>
+    <div class="my-block">Block 2</div>
+    <p>Inline Examples:<span class="my-inline2">Item 1</span><span class="my-inline2">Item 2</span><span class="my-inline2">Item 3</p></span>
+    <h2>Practice Form</h2>
+    <form action="submission.html" method="GET">
+        <label for="name">Name:</label>
+        <input id="name" name="name" type="text">
+        <br>
+        <br>
+        <label for="pw">Email:</label>
+        <input id="pw" name="pw" type="text">
+        <br>
+        <br>
+        <section>
+            <label for="feedback">Feedback:</label>
+            <textarea id="extra" name="feedback" rows="3" cols="48"></textarea>
+        </section>
+        <br>
+        <br>
+        <section class="role">
+            <label for="role">Role:</label>
+            <select id="role" name="role">
+                <option value="student">Student</option>
+                <option value="teacher">Teacher</option>
+                <option value="other">Other</option>
+            </select>
+        </section>
+        <br>
+        <input type="submit" value="Submit">
+    </form>
+    <p>© 2025 Block Vs Inline Elements Tutorial</p>
 </body>
 </html>
