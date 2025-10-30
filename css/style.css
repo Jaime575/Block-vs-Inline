@@ -2,3 +2,12 @@ html {
     background-color: rgb(107, 107, 107);
     color:antiquewhite;
 }
+
+#main-title {
+    text-decoration: underline;
+    text-transform: uppercase;
+}
+
+.centured-heading{
+    text-align:center;
+}
